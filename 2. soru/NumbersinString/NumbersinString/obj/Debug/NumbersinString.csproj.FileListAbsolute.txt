@@ -1,0 +1,7 @@
+C:\Users\Rabi\source\repos\NumbersinString\NumbersinString\bin\Debug\NumbersinString.exe.config
+C:\Users\Rabi\source\repos\NumbersinString\NumbersinString\bin\Debug\NumbersinString.exe
+C:\Users\Rabi\source\repos\NumbersinString\NumbersinString\bin\Debug\NumbersinString.pdb
+C:\Users\Rabi\source\repos\NumbersinString\NumbersinString\obj\Debug\NumbersinString.csproj.AssemblyReference.cache
+C:\Users\Rabi\source\repos\NumbersinString\NumbersinString\obj\Debug\NumbersinString.csproj.CoreCompileInputs.cache
+C:\Users\Rabi\source\repos\NumbersinString\NumbersinString\obj\Debug\NumbersinString.exe
+C:\Users\Rabi\source\repos\NumbersinString\NumbersinString\obj\Debug\NumbersinString.pdb

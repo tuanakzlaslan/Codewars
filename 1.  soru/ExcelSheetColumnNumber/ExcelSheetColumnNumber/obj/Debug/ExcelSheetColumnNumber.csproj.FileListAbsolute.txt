@@ -1,0 +1,7 @@
+C:\Users\Rabi\source\repos\ExcelSheetColumnNumber\ExcelSheetColumnNumber\bin\Debug\ExcelSheetColumnNumber.exe.config
+C:\Users\Rabi\source\repos\ExcelSheetColumnNumber\ExcelSheetColumnNumber\bin\Debug\ExcelSheetColumnNumber.exe
+C:\Users\Rabi\source\repos\ExcelSheetColumnNumber\ExcelSheetColumnNumber\bin\Debug\ExcelSheetColumnNumber.pdb
+C:\Users\Rabi\source\repos\ExcelSheetColumnNumber\ExcelSheetColumnNumber\obj\Debug\ExcelSheetColumnNumber.csproj.AssemblyReference.cache
+C:\Users\Rabi\source\repos\ExcelSheetColumnNumber\ExcelSheetColumnNumber\obj\Debug\ExcelSheetColumnNumber.csproj.CoreCompileInputs.cache
+C:\Users\Rabi\source\repos\ExcelSheetColumnNumber\ExcelSheetColumnNumber\obj\Debug\ExcelSheetColumnNumber.exe
+C:\Users\Rabi\source\repos\ExcelSheetColumnNumber\ExcelSheetColumnNumber\obj\Debug\ExcelSheetColumnNumber.pdb
